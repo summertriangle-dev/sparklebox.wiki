@@ -8,7 +8,8 @@
             500,
             750
           ],
-                ; Length of active effect at level 1 and level 10. For other levels, linearly interpolate.
+                ; Length of active effect at level 1 and level 10. For other levels,
+                ; linearly interpolate.
                 ; Divide by 100 to get seconds.
           "explain": "14秒毎、中確率でしばらくの間、PERFECTでライフ3回復",
                 ; Japanese effect description.
@@ -21,7 +22,8 @@
             3500,
             5250
           ],
-                ; Proc chance at level 1 and level 10. For other levels, linearly interpolate.
+                ; Proc chance at level 1 and level 10. For other levels,
+                ; linearly interpolate.
                 ; Divide by 100 to get percentage.
           "skill_name": "気高き微笑",
                 ; Translation usually available via read_tl.
