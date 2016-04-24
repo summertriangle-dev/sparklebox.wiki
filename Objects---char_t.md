@@ -36,8 +36,9 @@ Key information is written inline.
           "name_kana": "くろかわちあき",
           "personality": 3,
           "spine_size": 1,
-          "type": 2,
-                ; 1 = Cool, 2 = Passion, 3 = Cute
+          "type": "cool",
+                ; Any of "cool", "cute", "passion", "office"
+                ; (last one reserved for Chihiro)
           "valist": [],
           "voice": "",
                 ; Voice actress name (Japanese)
