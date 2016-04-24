@@ -8,6 +8,8 @@ Key information is written inline.
         {
           "album_id": 1680030,
           "attribute": 2,
+                ; Any of "cool", "cute", "passion", "office"
+                ; (last one reserved for Chihiro)
           "bonus_dance": 151,
           "bonus_hp": 2,
           "bonus_visual": 179,
